@@ -1,0 +1,17 @@
+{
+  "features": [
+    "MolecularWeight_pep",
+    "pep_len",
+    "BomanIndex_pep",
+    "Charge_pH7_pep",
+    "PolarFraction_pep",
+    "IsoelectricPoint_pep",
+    "AliphaticIndex_pep",
+    "Aromaticity_pep",
+    "HelixFraction_pep",
+    "0",
+    "AliphaticIndex_prot",
+    "missed_cleavages",
+    "is_missed_cleavage"
+  ]
+}
